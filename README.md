@@ -1,9 +1,10 @@
+
 <h1 align="center">Mahyar Ershad</h1>
 
 <h3 align="center">Senior Software Engineer</h3>
 
 <p align="center">
-  Software Architecture · System Design · Automation
+  Frontend Architecture · Enterprise Applications · System Design
 </p>
 
 <p align="center">
@@ -16,23 +17,73 @@
 
 ## About
 
-I design and build reliable, maintainable software
-with a focus on system architecture, automation,
-and AI-assisted engineering.
+Software engineer with over 5 years of hands-on experience,
+specializing in frontend architecture, complex enterprise
+applications, and scalable web systems.
 
-I value simplicity, engineering discipline,
-and long-term maintainability over unnecessary complexity.
+Experienced in independently delivering national-scale platforms,
+taking technical ownership, and mentoring developers.
 
-## Areas of Focus
+I value simplicity, engineering discipline, reliability,
+and long-term maintainability.
 
-- Software Architecture & System Design
-- AI-Assisted Engineering
-- Workflow Automation
-- Software Quality & Reliability
-- Web Application Development
+## Areas of Expertise
+
+- Frontend Architecture & System Design
+- Enterprise Application Development
+- Technical Ownership & Mentorship
+- Design Systems & Component Architecture
+- Performance Optimization & Code Quality
+- GIS, Data Visualization & Analytics
+- Workflow-driven Applications & Dynamic Forms
+
+## Selected Experience
+
+**National-Scale Monitoring Systems**  
+Secure telecommunications monitoring and analytics platforms.
+
+**Enterprise Workflow Systems**  
+BPMN-driven workflows, dynamic form builders, and complex
+business applications.
+
+**Geospatial Applications**  
+GIS-based route management, network monitoring,
+and analytical reporting.
+
+**Technical Mentorship**  
+Developer guidance, code reviews, and engineering quality.
+
+> Some professional projects are not publicly available
+> due to confidentiality requirements.
 
 ## Core Technologies
 
+**Languages & Frameworks**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,git" alt="Core Technologies" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,react,nextjs&theme=dark" alt="TypeScript, JavaScript, React, Next.js" />
 </p>
+
+**State Management & Data Fetching**
+
+<p>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=redux,zustand,reactquery&theme=dark" alt="Redux, Zustand, TanStack Query" />
+</p>
+
+**UI Engineering & Design Systems**
+
+<p>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=shadcn,tailwindcss,figma&theme=dark" alt="shadcn/ui, Tailwind CSS, Figma" />
+</p>
+
+**Engineering & Tooling**
+
+<p>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=git,docker,python&theme=dark" alt="Git, Docker, Python" />
+</p>
+
+## Current Focus
+
+- AI-Assisted Software Engineering
+- Workflow & Process Automation
+- Software Architecture & System Reliability
