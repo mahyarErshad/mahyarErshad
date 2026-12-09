@@ -53,9 +53,6 @@ and analytical reporting.
 **Technical Mentorship**  
 Developer guidance, code reviews, and engineering quality.
 
-> Some professional projects are not publicly available
-> due to confidentiality requirements.
-
 ## Core Technologies
 
 | Category | Technologies |
