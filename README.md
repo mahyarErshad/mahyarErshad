@@ -58,29 +58,12 @@ Developer guidance, code reviews, and engineering quality.
 
 ## Core Technologies
 
-**Languages & Frameworks**
-
-<p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,react,nextjs&theme=dark" alt="TypeScript, JavaScript, React, Next.js" />
-</p>
-
-**State Management & Data Fetching**
-
-<p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=redux,zustand,reactquery&theme=dark" alt="Redux, Zustand, TanStack Query" />
-</p>
-
-**UI Engineering & Design Systems**
-
-<p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=shadcn,tailwindcss,figma&theme=dark" alt="shadcn/ui, Tailwind CSS, Figma" />
-</p>
-
-**Engineering & Tooling**
-
-<p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=git,docker,python&theme=dark" alt="Git, Docker, Python" />
-</p>
+| Category | Technologies |
+| :--- | :--- |
+| Languages & Frameworks | <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,react,nextjs&theme=dark" height="40" alt="TypeScript, JavaScript, React, Next.js" /> |
+| State Management & Data Fetching | <img src="https://go-skill-icons.vercel.app/api/icons?i=redux,zustand,reactquery&theme=dark" height="40" alt="Redux, Zustand, TanStack Query" /> |
+| UI Engineering & Design Systems | <img src="https://go-skill-icons.vercel.app/api/icons?i=shadcn,tailwindcss,figma&theme=dark" height="40" alt="shadcn/ui, Tailwind CSS, Figma" /> |
+| Engineering & Tooling | <img src="https://go-skill-icons.vercel.app/api/icons?i=git,docker,python&theme=dark" height="40" alt="Git, Docker, Python" /> |
 
 ## Current Focus
 
